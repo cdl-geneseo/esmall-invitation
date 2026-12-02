@@ -26,9 +26,9 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 57.70414723434193,
+                    "lat": 76.84081641443098,
                     "line": true,
-                    "lon": -100.546875,
+                    "lon": -51.328125,
                     "zoom": 4
                 },
                 "media": {
@@ -44,9 +44,9 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 8.059229627200192,
+                    "lat": 62.91523303947614,
                     "line": true,
-                    "lon": -65.390625,
+                    "lon": -82.265625,
                     "zoom": 4
                 },
                 "media": {
@@ -62,7 +62,7 @@
             {
                 "date": "",
                 "location": {
-                    "lat": 59.712097173322924,
+                    "lat": -2.811371193331128,
                     "line": true,
                     "lon": -139.21874999999997,
                     "zoom": 4
@@ -75,6 +75,24 @@
                 "text": {
                     "headline": "Third slide",
                     "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                }
+            },
+            {
+                "date": "",
+                "location": {
+                    "lat": 36.59788913307022,
+                    "line": true,
+                    "lon": -142.734375,
+                    "zoom": 4
+                },
+                "media": {
+                    "caption": "",
+                    "credit": "",
+                    "url": ""
+                },
+                "text": {
+                    "headline": "Fourth slide",
+                    "text": "The fourth slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
                 }
             }
         ],
