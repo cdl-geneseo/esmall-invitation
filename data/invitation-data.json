@@ -14,12 +14,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small, Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/zaGrOkdlHxqZQiDjGl"
                 },
                 "text": {
-                    "headline": "Title slide",
-                    "text": "<span style='color: #ffffff;'>This will be the title slide. It will show a zoomed-out version of your image to the left. We can swap in any image we like for the one behind this text. We can also add an image above the text, but that might looked cluttered. A good example to follow is the <a href='https://storymap.knightlab.com/gigapixel/'>one on the StoryMapJS webite.</a></span>"
+                    "headline": "Freeze",
+                    "text": "<span style='color: #ffffff;'><p>Well done! You have chosen Freeze!</p> <p>Your parasympathetic and sympathetic nervous system works together to create a tonic immobility. Your body is paused. Your heart rate is slowed down. You’re temporarily shut down.</p><p>Sometimes freezing can be tactical, allowing you to assess the threat or avoid being spotted. THIS IS NOT ONE OF THOSE CASES. You were spotted before you entered the bathroom.</p></span>"
                 },
                 "type": "overview"
             },
@@ -32,13 +32,13 @@
                     "zoom": 4
                 },
                 "media": {
-                    "caption": "Caption goes here",
-                    "credit": "Attribution goes here",
-                    "url": "https://cdl-geneseo.github.io/esmall-invitation/images/invitation-challenge.jpg"
+                    "caption": "",
+                    "credit": "Elisabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/T1xQSatdhaG4MOdlcN"
                 },
                 "text": {
-                    "headline": "First slide",
-                    "text": "This is the first slide. When it loads, the image at left zooms in to a specified location. The text here will describe what's noteworthy about the location we've zoomed to. Each slide can contain a different image above the text, or no image at all."
+                    "headline": "THE SEA",
+                    "text": "<p>Your body feels frozen and your brain begins to slow down.</p><p>You can barely feel your heart beat.</p><p>You are lost within yourself.</p>"
                 }
             },
             {
@@ -51,12 +51,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small",
+                    "url": "https://on.soundcloud.com/BcjVTr5piYW19WYuNs"
                 },
                 "text": {
-                    "headline": "Second slide",
-                    "text": "When the second slide loads, we move to a new location. The text here will describe what's noteworthy about the new location."
+                    "headline": "Battle against the Demons",
+                    "text": "<p>You hear the tapping of your two fingers against your hip. They begin to ground you, and your prefrontal cortex begins to assert itself again.</p><p>With the first deep breath you’ve taken this entire time, you leap back and out the door.</p>"
                 }
             },
             {
@@ -69,12 +69,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small",
+                    "url": "https://on.soundcloud.com/dR5IlfLTRf6mzPXCJZ"
                 },
                 "text": {
-                    "headline": "Third slide",
-                    "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "NOW PROTECTED",
+                    "text": "You scream “FIRE!” instead of “HELP!”, because that’s the only way to get anyone’s attention in case of any emergency."
                 }
             },
             {
@@ -91,13 +91,13 @@
                     "url": ""
                 },
                 "text": {
-                    "headline": "Fourth slide",
-                    "text": "The fourth slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "no visible means of support",
+                    "text": "<p>After the attack, I went to a women’s center to speak with a professional. I recounted my story to the counselor: trusting my gut, assessing my environment, and fighting back. She told me she would have frozen despite her training and knowledge, and that most women in Raleigh would have frozen too.</p>  <p>For days, I waited in terror, holding onto each detail for when they call me to testify. The call never came. Shortly after his trial date, I received a private call from an officer apologizing for how the case was managed. Since the attacker was homeless, he would have been more of a financial burden to the state, and since I fled before a full assault, he was released.</p><p>I worry for the women who must walk among him, an anonymous predator who knows he can get away with it.</p>"
                 }
             }
         ],
         "zoomify": {
-            "attribution": "Beth Small",
+            "attribution": "Elisabeth Small",
             "height": 5821,
             "path": "https://cdl-geneseo.github.io/esmall-tiles-two/",
             "width": 3881
