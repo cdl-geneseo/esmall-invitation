@@ -295,6 +295,11 @@
   font-size: 15px;
   color: #666666;
 }
+
+.vco-storymap p.title-text {
+  color: #ffffff;
+}
+
 .vco-storymap p a {
   color: #666666;
   text-decoration: none;
